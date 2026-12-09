@@ -2,9 +2,10 @@
 
 ## Tabla resumen
 
-Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kgal gastadas
+Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 :---------|:-----:|-----:|-----:|---------:|---------------:|----:
 [Día 1](#día-1) | 08.12.2026 | >180,0 kg | 1243 kcal | 70 HdC | 100 P | -100 kcal
+[Día 2](#día-2) | 09.12.2026 | >180.0 kg | 1312 kcal | 81 HdC | 114 P | -100 kcal
 
 ## Registro diario
 
@@ -27,7 +28,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kgal gastadas
 
 **Ejercicio:**  
  - Bici elíptica 30’ ~100Kcal
- - Entrenamiento 1 (solo pecho)
+ - [Entrenamiento 1](./entrenamientos.md) (solo pecho)
 
 **Comentarios:**  
  - Me ha costado vencer la pereza y bajar al gym.
@@ -35,3 +36,35 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kgal gastadas
  - Siento hambre por primera vez en mucho tiempo
  - Y no me he tomado ninguna cerveza
 
+---
+
+### Día 2
+**09.12.2026 | >180.kg | 1312 kcal | 81 HdC | 114 P | -100 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+
+**Almuerzo:**  
+ - 200gr de queso cotagge: 188 kcal, 4 HdC, 24 P
+ - café solo
+
+**Comida:**  
+ - 200 gr de entraña plancha: 352 kcal, 0 HdC, 45 P  
+ - 100 gr de papatas fritas caseras: 330 kcal, 41 HdC, 4 P
+
+**Merienda:**  
+ - 1 naranja grande: 62 kcal, 15 HdC, 1 P  
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
+ 
+**Cena:**  
+ - 100 gr de tomates cherrie: 18 kcal, 4 HdC, 0 P
+ - 8 claras: 120 kcal, 2 HdC, 28 P  
+
+**Ejercicio:**  
+ - Bici elíptica 30’ ~100Kcal
+ - [Entrenamiento 1](./entrenamientos.md) (solo espalda)
+
+**Comentarios:**  
+ - Hoy he comido con los compañeros
+ - No me he comido el pan ni he tomado postre
+ - pero me he comido las patatas fritas

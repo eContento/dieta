@@ -8,6 +8,17 @@
 - 100gr de pechuga pollo plancha: 111 kcal, 0 HdC, 22 P
 - 150gr de pechuga pollo plancha: 166 kcal, 0 HdC, 33 P
 - 200gr de pechuga pollo plancha: 222 kcal, 0 HdC, 44 P
+- 100gr de queso cotagge: 94 kcal, 2 HdC, 12 P
+- 200gr de queso cotagge: 188 kcal, 4 HdC, 24 P
+- 200 gr de entraña plancha: 352 kcal, 0 HdC, 45 P
+- 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P
+- 30 claras: 420 kcal, 5 HdC, 110 P
+- 15 claras: 240 kcal, 3 HdC, 55 P
+- 10 claras: 150 kcal, 3 HdC, 35 P
+- 8 claras: 120 kcal, 2 HdC, 28 P
+- 50 gr de tomates cherrie: 9 kcal, 2 HdC, 0 P
+- 100 gr de tomates cherrie: 18 kcal, 4 HdC, 0 P
+
 
 
 
