@@ -4,13 +4,14 @@
 
 Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 :---------|:-----:|-----:|-----:|---------:|---------------:|----:
-[Día 1](#día-1) | 08.12.2026 | >180,0 kg | 1243 kcal | 70 HdC | 100 P | -100 kcal
-[Día 2](#día-2) | 09.12.2026 | >180.0 kg | 1312 kcal | 81 HdC | 114 P | -100 kcal
+[Día 1](#día-1) | 08.12.2026 | >181,0 kg | 1243 kcal | 70 HdC | 100 P | -100 kcal
+[Día 2](#día-2) | 09.12.2026 | >181.0 kg | 1312 kcal | 81 HdC | 114 P | -100 kcal
+[Día 3](#día-3) | 10.12.2026 | 180.9 kg | 1681 kcal | 42 HdC | 126 P | -100 kcal
 
 ## Registro diario
 
 ### Día 1
-**08.12.2026 | >180.kg | 1243 kcal | 70 HdC | 100 P | -100 kcal**
+**08.12.2026 | >181.kg | 1243 kcal | 70 HdC | 100 P | -100 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
@@ -28,7 +29,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 
 **Ejercicio:**  
  - Bici elíptica 30’ ~100Kcal
- - [Entrenamiento 1](./entrenamientos.md) (solo pecho)
+ - [Entrenamiento 1](./entrenamientos.md#rutina-1) (solo pecho)
 
 **Comentarios:**  
  - Me ha costado vencer la pereza y bajar al gym.
@@ -39,7 +40,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 2
-**09.12.2026 | >180.kg | 1312 kcal | 81 HdC | 114 P | -100 kcal**
+**09.12.2026 | >181.0 kg | 1312 kcal | 81 HdC | 114 P | -100 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
@@ -62,9 +63,45 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 
 **Ejercicio:**  
  - Bici elíptica 30’ ~100Kcal
- - [Entrenamiento 1](./entrenamientos.md) (solo espalda)
+ - [Entrenamiento 1](./entrenamientos.md#rutina-1) (solo espalda)
 
 **Comentarios:**  
  - Hoy he comido con los compañeros
  - No me he comido el pan ni he tomado postre
  - pero me he comido las patatas fritas
+
+---
+
+### Día 3
+**10.12.2026 | 180.9 kg | 1681 kcal | 42 HdC | 126 P | -100 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+
+**Almuerzo:**  
+ - 50 gr de rulo de queso de cabra: 168 kcal, 1 HdC, 8 P
+ - café solo
+
+**Comida:**  
+ - 300 gr coliflor, brocolí y zanahoria: 75 kcal, 11 HdC, 4 P  
+ - 250 gr de carne picada a la plancha: 718 kcal, 0 HdC, 63 P  
+
+**Merienda:**  
+ - Manzanilla con anís
+ - 1 naranja grande: 62 kcal, 15 HdC, 1 P  
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
+ 
+**Cena:**  
+ - 200 gr de salmón a la plancha: 416 kcal, 0 HdC, 38 P
+
+**Ejercicio:**  
+ - Bici elíptica 30’ ~100Kcal
+ - [Entrenamiento 2](./entrenamientos.md#rutina-2) (hombros, biceps y triceps)
+
+**Comentarios:**  
+ - Por fin la báscula me habla. Había pasado el límite de 180 kg y no me mostraba el peso.
+ - Empiezo a coger el gusto por ir al gym. Hoy no me ha dado pereza.
+ - He hecho el entremamiento de fuerza a mediodía
+ - Cardio por la tarde
+ - Desde que hago ejercicios de fuerza para la zona lumbar, estoy mejor.
+ - Pero aún no salgo a andar por el pertinaz dolor lumbar.
