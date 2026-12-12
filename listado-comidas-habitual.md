@@ -25,6 +25,11 @@
 - 200 gr coliflor, brocolí y zanahoria: 50 kcal, 7 HdC, 3 P
 - 300 gr coliflor, brocolí y zanahoria: 75 kcal, 11 HdC, 4 P
 - 200 gr de salmón a la plancha: 416 kcal, 0 HdC, 38 P
-
+- 1 barrita tostada con tomate: 275 kcal, 38 HdC, 7 P
+- 37,5 cl de vino: 225 kcal, 7 HdC, 2 P
+- 150 gr de ternera con pimientos (chino): 230 kcal, 8 HdC, 15 P 
+- 300 gr de ternera con pimientos (chino): 460 kcal, 15 HdC, 30 P 
+- 450 gr de ternera con pimientos (chino): 690 kcal, 23 HdC, 45 P 
+- 1 rollito de primavera: 170 kcal, 16 HdC, 3 P 
 
 

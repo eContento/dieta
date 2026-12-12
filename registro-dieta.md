@@ -7,11 +7,12 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 1](#día-1) | 08.12.2026 | >181,0 kg | 1243 kcal | 70 HdC | 100 P | -100 kcal
 [Día 2](#día-2) | 09.12.2026 | >181.0 kg | 1312 kcal | 81 HdC | 114 P | -100 kcal
 [Día 3](#día-3) | 10.12.2026 | 180.9 kg | 1681 kcal | 42 HdC | 126 P | -100 kcal
+[Día 4](#día-4) | 11.12.2026 | 179,4 kg | 1842 kcal | 157 HdC | 90 P | 0 kcal
 
 ## Registro diario
 
 ### Día 1
-**08.12.2026 | >181.kg | 1243 kcal | 70 HdC | 100 P | -100 kcal**
+**08.12.2026 | >181,0 kg | 1243 kcal | 70 HdC | 100 P | -100 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
@@ -40,7 +41,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 2
-**09.12.2026 | >181.0 kg | 1312 kcal | 81 HdC | 114 P | -100 kcal**
+**09.12.2026 | >181,0 kg | 1312 kcal | 81 HdC | 114 P | -100 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
@@ -73,7 +74,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 3
-**10.12.2026 | 180.9 kg | 1681 kcal | 42 HdC | 126 P | -100 kcal**
+**10.12.2026 | 180,9 kg | 1681 kcal | 42 HdC | 126 P | -100 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
@@ -105,3 +106,40 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Cardio por la tarde
  - Desde que hago ejercicios de fuerza para la zona lumbar, estoy mejor.
  - Pero aún no salgo a andar por el pertinaz dolor lumbar.
+
+ ---
+
+### Día 4
+**11.12.2026 | 179,4 kg | 1842 kcal | 157 HdC | 90 P | 0 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+
+**Almuerzo:**  
+ - 1 café con leche: 5 kcal, 0 HdC, 0 P
+ - 1 barrita tostada con tomate: 275 kcal, 38 HdC, 7 P
+
+**Comida:**  
+ - 100 gr de pan con semillas: 270 kcal, 44 HdC, 10 P
+ - 100 gr de lomo bajo: 166 kcal, 0 HdC, 21 P
+ - 37,5 cl de vino: 225 kcal, 7 HdC, 2 P
+ - Entrantes varios: 300 kcal, 30 HdC, 0 P
+
+**Merienda:**  
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P 
+
+**Cena:**  
+ - 1 rollito de primavera: 170 kcal, 16 HdC, 3 P
+ - 300 gr de ternera con pimientos (chino): 460 kcal, 15 HdC, 30 P 
+
+**Ejercicio:**  
+ - 
+
+**Comentarios:**  
+ - Estoy pasando un catarro. Esta noche he sudado mucho y tenía dolor de garganta. 
+ - Ha sido la comida de navidad de la empresa. 
+ - He tomado pan y vino, pero no me he pasado mucho. Nada de copas. 
+ - Hoy no he hecho ejercicio. 
+ - Por la tarde, cuando llegué a casa, me encontraba muy mal
+ - Es viernes, y las chicas querían pedir chino.
+ - Así que me he vuelto a saltar la dieta, aunque yo he comido ternera con pimientos. Nada de hidratos
