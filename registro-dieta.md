@@ -153,9 +153,6 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
 
-**Almuerzo:**  
- -  
-
 **Comida:**  
  - 50 gr de rulo de queso de cabra: 168 kcal, 1 HdC, 8 P
  - 300 gr de entrecot: 495 kcal, 0 HdC, 58 P
