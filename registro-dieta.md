@@ -8,6 +8,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 2](#día-2) | 09.12.2026 | >181.0 kg | 1312 kcal | 81 HdC | 114 P | -100 kcal
 [Día 3](#día-3) | 10.12.2026 | 180.9 kg | 1681 kcal | 42 HdC | 126 P | -100 kcal
 [Día 4](#día-4) | 11.12.2026 | 179,4 kg | 1842 kcal | 157 HdC | 90 P | 0 kcal
+[Día 5](#día-5) | 12.12.2026 | 180,0 kg | 1429 kcal | 35 HdC | 109 P | -670 kcal
 
 ## Registro diario
 
@@ -107,7 +108,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Desde que hago ejercicios de fuerza para la zona lumbar, estoy mejor.
  - Pero aún no salgo a andar por el pertinaz dolor lumbar.
 
- ---
+---
 
 ### Día 4
 **11.12.2026 | 179,4 kg | 1842 kcal | 157 HdC | 90 P | 0 kcal**
@@ -143,3 +144,36 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Por la tarde, cuando llegué a casa, me encontraba muy mal
  - Es viernes, y las chicas querían pedir chino.
  - Así que me he vuelto a saltar la dieta, aunque yo he comido ternera con pimientos. Nada de hidratos
+
+---
+
+### Día 5
+**12.12.2026 | 180,0 kg | 1429 kcal | 35 HdC | 109 P | -670 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+
+**Almuerzo:**  
+ -  
+
+**Comida:**  
+ - 50 gr de rulo de queso de cabra: 168 kcal, 1 HdC, 8 P
+ - 300 gr de entrecot: 495 kcal, 0 HdC, 58 P
+
+**Merienda:**  
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
+
+**Cena:**  
+ - 150 gr de gambas al ajillo: 456 kcal, 5 HdC, 25 P
+ - 200 gr de setas a la plancha: 68 kcal, 14 HdC, 6 P
+
+**Ejercicio:**  
+ - Paseo a media tarde: ~670 kcal
+
+**Comentarios:**  
+ - Sigo con el catarro. 
+ - Por lo que no he ido a entrenar al gym.
+ - Me he tomado acetilcisteina
+ - Por la tarde he salido a pasear, y me he tenido que sentar 4 veces por el dolor de espalada. 
+ - Pero no me he cansado ni me he fatigado
+ 

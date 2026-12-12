@@ -31,5 +31,13 @@
 - 300 gr de ternera con pimientos (chino): 460 kcal, 15 HdC, 30 P 
 - 450 gr de ternera con pimientos (chino): 690 kcal, 23 HdC, 45 P 
 - 1 rollito de primavera: 170 kcal, 16 HdC, 3 P 
+- 100 gr de entrecot: 165 kcal, 0 HdC, 19 P
+- 200 gr de entrecot: 330 kcal, 0 HdC, 39 P
+- 300 gr de entrecot: 495 kcal, 0 HdC, 58 P
+- 100 gr de setas a la plancha: 34 kcal, 7 HdC, 3 P
+- 200 gr de setas a la plancha: 68 kcal, 14 HdC, 6 P
+- 100 gr de gambas al ajillo: 304 kcal, 3 HdC, 17 P
+- 150 gr de gambas al ajillo: 456 kcal, 5 HdC, 25 P
+- 200 gr de gambas al ajillo: 608 kcal, 6 HdC, 34 P
 
 
