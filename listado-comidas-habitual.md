@@ -39,5 +39,9 @@
 - 100 gr de gambas al ajillo: 304 kcal, 3 HdC, 17 P
 - 150 gr de gambas al ajillo: 456 kcal, 5 HdC, 25 P
 - 200 gr de gambas al ajillo: 608 kcal, 6 HdC, 34 P
-
-
+- 50 gr de atún en conserva: 86 kcal, 0 HdC, 12 P
+- 100 gr de atún en conserva: 171 kcal, 0 HdC, 25 P
+- 150 gr de atún en conserva: 257 kcal, 0 HdC, 37 P
+- 250 gr de crema de hongos: 105 kcal, 8 HdC, 2 P
+- 1 tostada de pan con cereales y semillas: 42 kcal, 7 HdC, 1 P
+- 2 tostada de pan con cereales y semillas: 84 kcal, 14 HdC, 3 P

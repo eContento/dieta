@@ -9,6 +9,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 3](#día-3) | 10.12.2026 | 180.9 kg | 1681 kcal | 42 HdC | 126 P | -100 kcal
 [Día 4](#día-4) | 11.12.2026 | 179,4 kg | 1842 kcal | 157 HdC | 90 P | 0 kcal
 [Día 5](#día-5) | 12.12.2026 | 180,0 kg | 1429 kcal | 35 HdC | 109 P | -670 kcal
+[Día 6](#día-6) | 13.12.2026 | 180,1 kg | 1350 kcal | 76 HdC | 90 P | 0 kcal
 
 ## Registro diario
 
@@ -173,4 +174,31 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Me he tomado acetilcisteina
  - Por la tarde he salido a pasear, y me he tenido que sentar 4 veces por el dolor de espalada. 
  - Pero no me he cansado ni me he fatigado
+ 
+---
+
+### Día 6
+**13.12.2026 | 180,1 kg | 1350 kcal | 76 HdC | 90 P | 0 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+
+**Almuerzo:**  
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
+
+**Comida:**  
+ - 150 gr de gambas al ajillo: 456 kcal, 5 HdC, 25 P
+ - 200 gr de setas a la plancha: 68 kcal, 14 HdC, 6 P
+
+**Cena:**  
+ - 1 cerveza 0,0 tostada: 78 kcal, 19 HdC, 0 P
+ - 150 gr de atún en conserva: 257 kcal, 0 HdC, 37 P
+ - 25 gr de anchoas: 60 kcal, 1 HdC, 5P
+ - 250 gr de crema de hongos: 105 kcal, 8 HdC, 2 P
+ - 2 tostada de pan con cereales y semillas: 84 kcal, 14 HdC, 3 P
+
+**Comentarios:**  
+ - Sigo acatarrado. 
+ - Ha sido un día sedentario. Ni gimnasio, ni paseo.
+ - Aunque no tengo hambre, añado la crema de hongos y el pan a la recena, porque no he comido casi fibra y hoy he ingerido muy pocas calorías. No me interesa entrar en modo de reserva energética. Al contrario.
  
