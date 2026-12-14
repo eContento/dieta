@@ -10,6 +10,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 4](#día-4) | 11.12.2026 | 179,4 kg | 1842 kcal | 157 HdC | 90 P | 0 kcal
 [Día 5](#día-5) | 12.12.2026 | 180,0 kg | 1429 kcal | 35 HdC | 109 P | -670 kcal
 [Día 6](#día-6) | 13.12.2026 | 180,1 kg | 1350 kcal | 76 HdC | 90 P | 0 kcal
+[Día 7](#día-7) | 14.12.2026 | 179,4 kg | 1225 kcal | 55 HdC | 135 P | 0 kcal
 
 ## Registro diario
 
@@ -201,4 +202,31 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Sigo acatarrado. 
  - Ha sido un día sedentario. Ni gimnasio, ni paseo.
  - Aunque no tengo hambre, añado la crema de hongos y el pan a la recena, porque no he comido casi fibra y hoy he ingerido muy pocas calorías. No me interesa entrar en modo de reserva energética. Al contrario.
+ 
+---
+
+### Día 7
+**14.12.2026 | 179,41 kg | 1225 kcal | 55 HdC | 135 P | 0 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+
+**Comida:**  
+ - 300 gr coliflor, brocolí y zanahoria: 75 kcal, 11 HdC, 4 P  
+ - 300 gr de solomillo de cerdo a la planca: 393 kcal, 0 HdC, 63 P
+
+**Merienda:**  
+ - 250 gr de crema de hongos: 105 kcal, 8 HdC, 2 P
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
+
+**Cena:**  
+ - 100 gr de tomates cherrie: 18 kcal, 4 HdC, 0 P
+ - 75 gr de atún en conserva: 128 kcal, 0 HdC, 18 P
+ - 25 gr de anchoas: 60 kcal, 1 HdC, 5P
+ - 8 claras: 120 kcal, 2 HdC, 28 P  
+ - 2 tostada de pan con cereales y semillas: 84 kcal, 14 HdC, 3 P
+
+**Comentarios:**  
+ - Sigo acatarrado y no he querido entrenar hasta que me cure.
+ - Últimamente me despierto solo por las mañanas. Sin despertador.
  

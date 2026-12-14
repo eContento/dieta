@@ -45,3 +45,6 @@
 - 250 gr de crema de hongos: 105 kcal, 8 HdC, 2 P
 - 1 tostada de pan con cereales y semillas: 42 kcal, 7 HdC, 1 P
 - 2 tostada de pan con cereales y semillas: 84 kcal, 14 HdC, 3 P
+- 100 gr de solomillo de cerdo a la planca: 131 kcal, 0 HdC, 21 P
+- 200 gr de solomillo de cerdo a la planca: 262 kcal, 0 HdC, 42 P
+- 300 gr de solomillo de cerdo a la planca: 393 kcal, 0 HdC, 63 P
