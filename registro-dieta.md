@@ -1,7 +1,6 @@
 # Dieta
 
 ## Tabla resumen
-
 Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 :---------|:-----:|-----:|-----:|---------:|---------------:|----:
 [Día 1](#día-1) | 08.12.2026 | >181,0 kg | 1243 kcal | 70 HdC | 100 P | -100 kcal
@@ -11,9 +10,15 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 5](#día-5) | 12.12.2026 | 180,0 kg | 1429 kcal | 35 HdC | 109 P | -670 kcal
 [Día 6](#día-6) | 13.12.2026 | 180,1 kg | 1350 kcal | 76 HdC | 90 P | 0 kcal
 [Día 7](#día-7) | 14.12.2026 | 179,4 kg | 1225 kcal | 55 HdC | 135 P | 0 kcal
+[Día 8](#día-8) | 15.12.2026 | 178,9 kg | ??? kcal | ??? HdC | ??? P | ??? kcal
+
+
+## Gráfico
+![Peso](./img/Peso.svg)
+
+[⬆️](#tabla-resumen)
 
 ## Registro diario
-
 ### Día 1
 **08.12.2026 | >181,0 kg | 1243 kcal | 70 HdC | 100 P | -100 kcal**
 
@@ -41,6 +46,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Siento hambre por primera vez en mucho tiempo
  - Y no me he tomado ninguna cerveza
 
+[⬆️](#tabla-resumen)
 ---
 
 ### Día 2
@@ -74,6 +80,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - No me he comido el pan ni he tomado postre
  - pero me he comido las patatas fritas
 
+[⬆️](#tabla-resumen)
 ---
 
 ### Día 3
@@ -110,6 +117,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Desde que hago ejercicios de fuerza para la zona lumbar, estoy mejor.
  - Pero aún no salgo a andar por el pertinaz dolor lumbar.
 
+[⬆️](#tabla-resumen)
 ---
 
 ### Día 4
@@ -147,6 +155,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Es viernes, y las chicas querían pedir chino.
  - Así que me he vuelto a saltar la dieta, aunque yo he comido ternera con pimientos. Nada de hidratos
 
+[⬆️](#tabla-resumen)
 ---
 
 ### Día 5
@@ -175,7 +184,8 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Me he tomado acetilcisteina
  - Por la tarde he salido a pasear, y me he tenido que sentar 4 veces por el dolor de espalada. 
  - Pero no me he cansado ni me he fatigado
- 
+
+[⬆️](#tabla-resumen) 
 ---
 
 ### Día 6
@@ -202,7 +212,8 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - Sigo acatarrado. 
  - Ha sido un día sedentario. Ni gimnasio, ni paseo.
  - Aunque no tengo hambre, añado la crema de hongos y el pan a la recena, porque no he comido casi fibra y hoy he ingerido muy pocas calorías. No me interesa entrar en modo de reserva energética. Al contrario.
- 
+
+[⬆️](#tabla-resumen) 
 ---
 
 ### Día 7
@@ -229,4 +240,13 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 **Comentarios:**  
  - Sigo acatarrado y no he querido entrenar hasta que me cure.
  - Últimamente me despierto solo por las mañanas. Sin despertador.
- 
+
+[⬆️](#tabla-resumen) 
+---
+
+### Día 8
+**15.12.2026 | 178,9 kg | ??? kcal | ??? HdC | ??? P | 0 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+
