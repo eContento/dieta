@@ -14,7 +14,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 
 
 ## Gráfico
-![Peso](./img/Peso.svg)
+![Peso](./img/chart.svg)
 
 [⬆️](#tabla-resumen)
 
@@ -252,6 +252,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 
 **Almuerzo:**  
  - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
+ - manzanilla con anís
 
 **Comida:**  
  - 200 gr de setas a la plancha: 68 kcal, 14 HdC, 6 P
@@ -268,3 +269,4 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 
 [⬆️](#tabla-resumen) 
 ---
+
