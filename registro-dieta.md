@@ -10,7 +10,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 5](#día-5) | 12.12.2026 | 180,0 kg | 1429 kcal | 35 HdC | 109 P | -670 kcal
 [Día 6](#día-6) | 13.12.2026 | 180,1 kg | 1350 kcal | 76 HdC | 90 P | 0 kcal
 [Día 7](#día-7) | 14.12.2026 | 179,4 kg | 1225 kcal | 55 HdC | 135 P | 0 kcal
-[Día 8](#día-8) | 15.12.2026 | 178,9 kg | ??? kcal | ??? HdC | ??? P | ??? kcal
+[Día 8](#día-8) | 15.12.2026 | 178,9 kg | 1302 kcal | 84 HdC | 132 P | 0 kcal
 
 
 ## Gráfico
@@ -245,7 +245,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 8
-**15.12.2026 | 178,9 kg | ??? kcal | ??? HdC | ??? P | 0 kcal**
+**15.12.2026 | 178,9 kg | 1302 kcal | 84 HdC | 132 P | 0 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
@@ -259,10 +259,15 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - 300 gr de solomillo de cerdo a la planca: 393 kcal, 0 HdC, 63 P
 
 **Merienda:**  
- - xxx
+ - 1 tostada de pan de molde: 77 kcal, 15 HdC, 2 P
+ - 15 g queso philadelphia light: 23 kcal, 1 HdC, 1 P
+ - 75 gr de atún en conserva: 128 kcal, 0 HdC, 18 P
 
 **Cena:**  
- - xxx
+ - 150 gr coliflor, brocolí y zanahoria: 37 kcal, 6 HdC, 2 P  
+ - 200 gr queso fesco cotagge: 188 kcal, 4 HdC, 24 P
+ - 2 tostada de pan con cereales y semillas: 84 kcal, 14 HdC, 3 P
+ - 1 naranja grande: 62 kcal, 15 HdC, 1 P  
 
 **Comentarios:**  
  - Ya he perdido mis dos primeros kg :-)

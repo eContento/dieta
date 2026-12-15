@@ -48,3 +48,6 @@
 - 100 gr de solomillo de cerdo a la planca: 131 kcal, 0 HdC, 21 P
 - 200 gr de solomillo de cerdo a la planca: 262 kcal, 0 HdC, 42 P
 - 300 gr de solomillo de cerdo a la planca: 393 kcal, 0 HdC, 63 P
+- 1 tostada de pan de molde: 77 kcal, 15 HdC, 2 P
+- 100 gr queso fesco cotagge: 94 kcal, 2 HdC, 12 P
+- 200 gr queso fesco cotagge: 188 kcal, 4 HdC, 24 P
