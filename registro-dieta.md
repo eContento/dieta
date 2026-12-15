@@ -250,3 +250,21 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
 
+**Almuerzo:**  
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
+
+**Comida:**  
+ - 200 gr de setas a la plancha: 68 kcal, 14 HdC, 6 P
+ - 300 gr de solomillo de cerdo a la planca: 393 kcal, 0 HdC, 63 P
+
+**Merienda:**  
+ - xxx
+
+**Cena:**  
+ - xxx
+
+**Comentarios:**  
+ - Ya he perdido mis dos primeros kg :-)
+
+[⬆️](#tabla-resumen) 
+---
