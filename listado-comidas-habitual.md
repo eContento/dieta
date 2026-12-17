@@ -51,3 +51,11 @@
 - 1 tostada de pan de molde: 77 kcal, 15 HdC, 2 P
 - 100 gr queso fesco cotagge: 94 kcal, 2 HdC, 12 P
 - 200 gr queso fesco cotagge: 188 kcal, 4 HdC, 24 P
+- 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
+- 100 gr de crema de verduras: 64 kcal, 7 HdC, 2 P
+- 200 gr de crema de verduras: 128 kcal, 14 HdC, 4 P
+- 1 cerveza Alhambra reserva 1925: 185 kcal, 15 HdC, 1 P
+- 2 cerveza Alhambra reserva 1925: 370 kcal, 30 HdC, 2 P
+- 1 cerveza Mahou Maestra: 221 kcal, 19 HdC, 1 P
+- 2 cerveza Mahou Maestra: 442 kcal, 38 HdC, 2 P
+- 25 gr de anchoas: 60 kcal, 1 HdC, 5P

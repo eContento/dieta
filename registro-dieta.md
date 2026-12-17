@@ -11,6 +11,9 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 6](#día-6) | 13.12.2026 | 180,1 kg | 1350 kcal | 76 HdC | 90 P | 0 kcal
 [Día 7](#día-7) | 14.12.2026 | 179,4 kg | 1225 kcal | 55 HdC | 135 P | 0 kcal
 [Día 8](#día-8) | 15.12.2026 | 178,9 kg | 1302 kcal | 84 HdC | 132 P | 0 kcal
+[Día 9](#día-9) | 16.12.2026 | 179,0 kg | 1466 kcal | 91 HdC | 99 P | 0 kcal
+[Día 10](#día-10) | 17.12.2026 | 178,7 kg | ??? kcal | ??? HdC | ??? P | ??? kcal
+
 
 
 ## Gráfico
@@ -275,3 +278,38 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [⬆️](#tabla-resumen) 
 ---
 
+### Día 9
+**16.12.2026 | 179,0 kg | 1466 kcal | 91 HdC | 99 P | 0 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+ - 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
+
+**Almuerzo:**  
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
+ - manzanilla con anís
+
+**Comida:**  
+ - 200 gr de crema de verduras: 128 kcal, 14 HdC, 4 P
+ - 200 gr de solomillo de cerdo a la planca: 262 kcal, 0 HdC, 42 P
+
+**Merienda:**  
+ - 2 cerveza Mahou Maestra: 442 kcal, 38 HdC, 2 P
+
+**Cena:**  
+ - 100 gr de tomates cherrie: 18 kcal, 4 HdC, 0 P
+ - 25 gr de anchoas: 60 kcal, 1 HdC, 5P
+ - 150gr de pechuga pollo plancha: 166 kcal, 0 HdC, 33 P
+
+**Comentarios:**  
+ - Ayer no salí ni a pasear ni a entrenar. Y tuvo sus efectos secundarios.
+ - No seguí perdiendo
+ - No dormí bien, por cargo de conciencia y porque no estaba lo suficientemente cansado.
+ - De todo se aprende.
+ - Y hoy, me ha surgido algo que me ha impedido ir al gym
+ - Me ha cambiado el caracter y me he enfadado
+ - Y encima ha debilitado mi fuerza de voluntad haciendo la compra
+ - Y me he tomado dos cervezas
+ - El detonante ha sido NO ir al gimnasio como tenía en mente
+
+[⬆️](#tabla-resumen) 
