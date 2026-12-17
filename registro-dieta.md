@@ -313,3 +313,28 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - El detonante ha sido NO ir al gimnasio como tenía en mente
 
 [⬆️](#tabla-resumen) 
+---
+
+### Día 10
+**17.12.2026 | 178,7 kg | ??? kcal | ??? HdC | ??? P | ??? kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+ - 1 mandarina
+
+**Almuerzo:**  
+ - 1 café con leche: 5 kcal, 0 HdC, 0 P
+ - 1 barrita tostada con tomate: 275 kcal, 38 HdC, 7 P
+
+**Comida:**  
+ - xxx
+
+**Merienda:**  
+ - xxx
+
+**Cena:**  
+ - xxx
+
+**Comentarios:**  
+ - xxx
+
