@@ -12,7 +12,8 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 7](#día-7) | 14.12.2026 | 179,4 kg | 1225 kcal | 55 HdC | 135 P | 0 kcal
 [Día 8](#día-8) | 15.12.2026 | 178,9 kg | 1302 kcal | 84 HdC | 132 P | 0 kcal
 [Día 9](#día-9) | 16.12.2026 | 179,0 kg | 1466 kcal | 91 HdC | 99 P | 0 kcal
-[Día 10](#día-10) | 17.12.2026 | 178,7 kg | ??? kcal | ??? HdC | ??? P | ??? kcal
+[Día 10](#día-10) | 17.12.2026 | 178,7 kg | 1432 kcal | 168 HdC | 79 P | 0 kcal
+[Día 11](#día-11) | 18.12.2026 | 180,2 kg | ??? kcal | ??? HdC | ??? P | ??? kcal
 
 
 
@@ -316,25 +317,56 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 10
-**17.12.2026 | 178,7 kg | ??? kcal | ??? HdC | ??? P | ??? kcal**
+**17.12.2026 | 178,7 kg | 1432 kcal | 168 HdC | 79 P | 0 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
- - 1 mandarina
+ - 1 mandarina: 55 kcal, 14 HdC, 1 P
 
 **Almuerzo:**  
  - 1 café con leche: 5 kcal, 0 HdC, 0 P
  - 1 barrita tostada con tomate: 275 kcal, 38 HdC, 7 P
 
 **Comida:**  
- - xxx
-
-**Merienda:**  
- - xxx
+ - media pizza mediana telepizza: 550 kcal, 60 HdC, 25 P
+ - 500 ml kas naranja: 104 kcal, 24 HdC, 0 P
 
 **Cena:**  
- - xxx
+ - 8 claras: 120 kcal, 2 HdC, 28 P  
+ - 200 gr de crema de verduras: 128 kcal, 14 HdC, 4 P
+ - 25 gr de anchoas: 60 kcal, 1 HdC, 5P
 
 **Comentarios:**  
+ - hoy era reunión en la oficina y de ahí lo de las pizzas
+ - he tomado mucho socio, espero retención de líquidos
+
+[⬆️](#tabla-resumen) 
+---
+
+### Día 11
+**18.12.2026 | 180,2 kg | ??? kcal | ??? HdC | ??? P | ??? kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+ - 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
+
+**Almuerzo**
  - xxx
 
+**Comida:**
+ - xxx
+
+**Merienda:**
+ - xxx
+
+**Cena:**
+ - xxx
+
+**Deporte:**
+ - xxx
+
+**Comentarios:**
+ - xxx
+
+[⬆️](#tabla-resumen) 
+---
