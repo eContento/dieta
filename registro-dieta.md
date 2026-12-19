@@ -13,7 +13,8 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 8](#día-8) | 15.12.2026 | 178,9 kg | 1302 kcal | 84 HdC | 132 P | 0 kcal
 [Día 9](#día-9) | 16.12.2026 | 179,0 kg | 1466 kcal | 91 HdC | 99 P | 0 kcal
 [Día 10](#día-10) | 17.12.2026 | 178,7 kg | 1432 kcal | 168 HdC | 79 P | 0 kcal
-[Día 11](#día-11) | 18.12.2026 | 180,2 kg | ??? kcal | ??? HdC | ??? P | ??? kcal
+[Día 11](#día-11) | 18.12.2026 | 180,2 kg | 2533 kcal | 189 HdC | 120 P | 0 kcal
+[Día 12](#día-12) | 19.12.2026 | 180,7 kg | 1350 kcal | 116 HdC | 67 P | 0 kcal
 
 
 
@@ -344,29 +345,59 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 11
-**18.12.2026 | 180,2 kg | ??? kcal | ??? HdC | ??? P | ??? kcal**
+**18.12.2026 | 180,2 kg | 2533 kcal | 189 HdC | 120 P | 0 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
  - 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
 
 **Almuerzo**
- - xxx
+ - 1 naranja grande: 62 kcal, 15 HdC, 1 P
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
 
 **Comida:**
- - xxx
+ - 250 gr de champis con jamón (12 gr): 78 kcal, 5 HdC, 11 P
+ - 200gr de pechuga pollo plancha: 222 kcal, 0 HdC, 44 P
+ - 1 tostada de pan con cereales y semillas: 42 kcal, 7 HdC, 1 P
 
 **Merienda:**
- - xxx
+ - 4 cerveza Mahou Maestra: 884 kcal, 76 HdC, 4 P
 
 **Cena:**
- - xxx
-
-**Deporte:**
- - xxx
+ - 125 gr de empanada de pollo: 320 kcal, 35 HdC, 9 P
+ - 2 tostada de pan con cereales y semillas: 84 kcal, 14 HdC, 3 P
+ - 100 gr queso de cabra de untar: 256 kcal, 3 HdC, 7 P
+ - 100 gr de jamón serrano: 195 kcal, 0 HdC, 27 P
 
 **Comentarios:**
- - xxx
+ - no fui al gimnasio otra vez
+ - me pasé de nuevo con las cervezas, y no es que tenga calorías, es que dejo de ir al gimnasio, y luego me paso con la cena
+ - y es una pena, porque tiro todo el esfuerzo de la semana por la borda en un rato
+ - hoy comienzo mis vacaciones
+
+[⬆️](#tabla-resumen) 
+---
+
+### Día 12
+**19.12.2026 | 180,7 kg | 1350 kcal | 116 HdC | 67 P | 0 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+ - 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
+
+**Comida:**
+ - 300 gr de lentejas con chorizo: 306 kcal, 29 HdC, 13 P
+ - 1 copa de vino (200 ml): 170 kcal, 6 HdC, 0 P
+
+**Merienda:**
+ - 3 lacitos de hojaldre: 347 kcal, 45 HdC, 2 P
+
+**Cena:**
+ - 300 gr de zamburiñas a la plancha: 244 kcal, 2 HdC, 42 P
+
+**Comentarios:**
+ - otro día sin ir al gimnasio
+ - han venido todos a casa a comer lentejas
 
 [⬆️](#tabla-resumen) 
 ---

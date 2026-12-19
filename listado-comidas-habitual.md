@@ -59,3 +59,12 @@
 - 1 cerveza Mahou Maestra: 221 kcal, 19 HdC, 1 P
 - 2 cerveza Mahou Maestra: 442 kcal, 38 HdC, 2 P
 - 25 gr de anchoas: 60 kcal, 1 HdC, 5P
+- 125 gr de empanada de pollo: 320 kcal, 35 HdC, 9 P
+- 100 gr queso de cabra de untar: 256 kcal, 3 HdC, 7 P
+- 100 gr de jamón serrano: 195 kcal, 0 HdC, 27 P
+- 250 gr de champis con jamón (12 gr): 78 kcal, 5 HdC, 11 P
+- 300 gr de lentejas con chorizo: 306 kcal, 29 HdC, 13 P
+- 3 lacitos de hojaldre: 347 kcal, 45 HdC, 2 P
+- 100 gr de zamburiñas a la plancha: 78 kcal, 1 HdC, 14 P
+- 200 gr de zamburiñas a la plancha: 156 kcal, 2 HdC, 28 P
+- 300 gr de zamburiñas a la plancha: 244 kcal, 2 HdC, 42 P
