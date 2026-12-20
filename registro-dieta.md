@@ -15,7 +15,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 10](#día-10) | 17.12.2026 | 178,7 kg | 1432 kcal | 168 HdC | 79 P | 0 kcal
 [Día 11](#día-11) | 18.12.2026 | 180,2 kg | 2533 kcal | 189 HdC | 120 P | 0 kcal
 [Día 12](#día-12) | 19.12.2026 | 180,7 kg | 1350 kcal | 116 HdC | 67 P | 0 kcal
-
+[Día 13](#día-13) | 20.12.2026 | 180,0 kg | 1344 kcal | 84 HdC | 107 P | -564 kcal
 
 
 ## Gráfico
@@ -398,6 +398,38 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 **Comentarios:**
  - otro día sin ir al gimnasio
  - han venido todos a casa a comer lentejas
+
+[⬆️](#tabla-resumen) 
+---
+
+### Día 13
+**20.12.2026 | 180,0 kg | 1344 kcal | 84 HdC | 107 P | -564 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+ - 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
+
+**Comida:**
+ - 1 hamburguesa de cordero (120 g): 211 kcal, 1 HdC, 22 P
+ - crema de verduras DIA% (500 g): 205 kcal, 17 HdC, 6 P
+ - 1 tostada de pan con cereales y semillas: 42 kcal, 7 HdC, 1 P
+
+**Merienda:**
+ - 2 mandarina: 74 kcal, 20 HdC, 1 P
+ - 15 gr de nueces peladas (6 mitades): 107 kcal, 0 HdC, 3 P  
+
+**Cena:**
+ - 100 gr de lechuga iceberg: 16 kcal, 1 HdC, 0 P
+ - 200 gr de solomillo de ternera: 218 kcal, 0 HdC, 40 P
+ - 200gr de queso cotagge: 188 kcal, 4 HdC, 24 P
+
+**Ejercicio:**  
+ - Paseo por la mañana: ~564 kcal
+
+**Comentarios:**
+ - El paseo ha estado bien, aunque la espalda me ha dado guerra.
+ - Aunque no tengo hambre, hoy la ingesta parece que ha sido baja en nutrientes, pero es que no me entra más.
+ - Voy a tener que meter más calorías y proteina en almuerzo y merienda.
 
 [⬆️](#tabla-resumen) 
 ---

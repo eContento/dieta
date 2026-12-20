@@ -68,3 +68,11 @@
 - 100 gr de zamburiñas a la plancha: 78 kcal, 1 HdC, 14 P
 - 200 gr de zamburiñas a la plancha: 156 kcal, 2 HdC, 28 P
 - 300 gr de zamburiñas a la plancha: 244 kcal, 2 HdC, 42 P
+- 1 hamburguesa de cordero (120 g): 211 kcal, 1 HdC, 22 P
+- crema de verduras DIA% (500 g): 205 kcal, 17 HdC, 6 P
+- 1 mandarina: 37 kcal, 10 HdC, 0 P
+- 2 mandarina: 74 kcal, 20 HdC, 1 P
+- 100 gr de solomillo de ternera: 109 kcal, 0 HdC, 20 P
+- 200 gr de solomillo de ternera: 218 kcal, 0 HdC, 40 P
+- 250 gr de solomillo de ternera: 273 kcal, 0 HdC, 50 P
+- 300 gr de solomillo de ternera: 327 kcal, 0 HdC, 60 P
