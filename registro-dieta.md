@@ -16,7 +16,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 11](#día-11) | 18.12.2026 | 180,2 kg | 2533 kcal | 189 HdC | 120 P | 0 kcal
 [Día 12](#día-12) | 19.12.2026 | 180,7 kg | 1350 kcal | 116 HdC | 67 P | 0 kcal
 [Día 13](#día-13) | 20.12.2026 | 180,0 kg | 1344 kcal | 84 HdC | 107 P | -564 kcal
-
+[Día 14](#día-14) | 21.12.2026 | 179,1 kg | ??? kcal | ??? HdC | ??? P | ??? kcal
 
 ## Gráfico
 ![Peso](./img/chart.svg)
@@ -433,3 +433,30 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 
 [⬆️](#tabla-resumen) 
 ---
+
+### Día 14
+**21.12.2026 | 179,1 kg | ??? kcal | ??? HdC | ??? P | ??? kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+ - 150 gr de melón:
+
+**Almuerzo:**
+ - xxx 
+
+**Comida:**
+ - xxx
+
+**Merienda:**
+ - xxx
+
+**Cena:**
+ - xxx
+
+**Ejercicio:**  
+ - xxx
+
+**Comentarios:**
+ - xxx
+
+[⬆️](#tabla-resumen) 
