@@ -17,7 +17,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 12](#día-12) | 19.12.2026 | 180,7 kg | 1350 kcal | 116 HdC | 67 P | 0 kcal
 [Día 13](#día-13) | 20.12.2026 | 180,0 kg | 1344 kcal | 84 HdC | 107 P | -564 kcal
 [Día 14](#día-14) | 21.12.2026 | 179,1 kg | 1577 kcal | 86 HdC | 154 P | 0 kcal
-[Día 15](#día-15) | 22.12.2026 | 178,2 kg | ??? kcal | ??? HdC | ??? P | ? kcal
+[Día 15](#día-15) | 22.12.2026 | 178,2 kg | 1655 kcal | 60 HdC | 141 P | ? kcal
 
 ## Gráfico
 ![Peso](./img/chart.svg)
@@ -472,7 +472,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 15
-**22.12.2026 | 178,2 kg | 1036 kcal | 56 HdC | 75 P | 0 kcal**
+**22.12.2026 | 178,2 kg | 1655 kcal | 60 HdC | 141 P | 0 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
@@ -486,15 +486,17 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - 200 gr de lacón a la gallega: 306 kcal, 2 HdC, 34 P
 
 **Merienda:**
- - 200gr de queso cotagge: 188 kcal, 4 HdC, 24 P
+ - 200 gr de queso cotagge: 188 kcal, 4 HdC, 24 P
 
 **Cena:**
- - xxx
+ - 100 gr de lechuga iceberg: 16 kcal, 1 HdC, 0 P
+ - 275 gr de salmón ahumado: 603 kcal, 3 HdC, 66 P
 
 **Ejercicio:**  
  - [Entrenamiento 2](./entrenamientos.md#rutina-2) 
 
 **Comentarios:**
  - he debido de dormir con la pierna encogida porque al levantarme me dolía la rodilla izquierda. Aunque ayer no hice nada de desgaste articular. Es posible que comience a tener cierto grado de artrosis en esa rodilla. 
+ - por la tarde/noche estoy muy cansado. No sé si me faltan HdC, o son las agujetas del gym que empiezan a pasar mella. Si mañana puedo ir, haré algo de cardio.
 
 [⬆️](#tabla-resumen) 
