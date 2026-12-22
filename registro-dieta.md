@@ -16,7 +16,8 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 11](#día-11) | 18.12.2026 | 180,2 kg | 2533 kcal | 189 HdC | 120 P | 0 kcal
 [Día 12](#día-12) | 19.12.2026 | 180,7 kg | 1350 kcal | 116 HdC | 67 P | 0 kcal
 [Día 13](#día-13) | 20.12.2026 | 180,0 kg | 1344 kcal | 84 HdC | 107 P | -564 kcal
-[Día 14](#día-14) | 21.12.2026 | 179,1 kg | ??? kcal | ??? HdC | ??? P | ??? kcal
+[Día 14](#día-14) | 21.12.2026 | 179,1 kg | 1577 kcal | 86 HdC | 154 P | 0 kcal
+[Día 15](#día-15) | 22.12.2026 | 178,2 kg | ??? kcal | ??? HdC | ??? P | ? kcal
 
 ## Gráfico
 ![Peso](./img/chart.svg)
@@ -435,14 +436,50 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 14
-**21.12.2026 | 179,1 kg | ??? kcal | ??? HdC | ??? P | ??? kcal**
+**21.12.2026 | 179,1 kg | 1577 kcal | 86 HdC | 154 P | 0 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
- - 150 gr de melón:
+ - 150 gr de melón: 54 kcal, 14 HdC, 0 P
 
 **Almuerzo:**
- - xxx 
+ - 25 gr de avellanas tostadas: 173 kcal, 2 HdC, 3 P
+ - 1 naranja grande: 62 kcal, 15 HdC, 1 P
+ - 8 claras: 120 kcal, 2 HdC, 28 P
+
+**Comida:**
+ - 150 gr brotes de ajetes tiernos: 43 kcal, 7 HdC, 2 P
+ - 250 gr de solomillo de ternera: 273 kcal, 0 HdC, 50 P
+
+**Merienda:**
+ - 2 tostada de pan con cereales y semillas: 84 kcal, 14 HdC, 3 P
+ - 25 gr de queso azul untar: 56 kcal, 1 HdC, 1 P
+
+**Cena:**
+ - 225 gr de salmón ahumado: 493 kcal, 2 HdC, 54 P
+ - 2 tostada de pan con cereales y semillas: 84 kcal, 14 HdC, 3 P
+
+**Ejercicio:**  
+ - [Entrenamiento 1](./entrenamientos.md#rutina-1) (al 80%)
+
+**Comentarios:**
+ - he madrugado, porque me apetecía llevar a María al instituto.
+ - luego fui al gym y muchas tareas domésticas. 
+ - al llgar la noche estaba muy cansado. Hice muchas cosas. Pero he dormido muy bien.
+
+[⬆️](#tabla-resumen) 
+
+---
+
+### Día 15
+**22.12.2026 | 178,2 kg | ??? kcal | ??? HdC | ??? P | ??? kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+ - 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
+
+**Almuerzo:**
+ - xxx
 
 **Comida:**
  - xxx
@@ -454,9 +491,9 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - xxx
 
 **Ejercicio:**  
- - xxx
+ - [Entrenamiento 2](./entrenamientos.md#rutina-2) 
 
 **Comentarios:**
- - xxx
+ - he debido de dormir con la pierna encogida porque al levantarme me dolía la rodilla izquierda. Aunque ayer no hice nada de desgaste articular. Es posible que comience a tener cierto grado de artrosis en esa rodilla. 
 
 [⬆️](#tabla-resumen) 

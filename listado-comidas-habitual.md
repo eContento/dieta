@@ -76,3 +76,12 @@
 - 200 gr de solomillo de ternera: 218 kcal, 0 HdC, 40 P
 - 250 gr de solomillo de ternera: 273 kcal, 0 HdC, 50 P
 - 300 gr de solomillo de ternera: 327 kcal, 0 HdC, 60 P
+- 100 gr brotes de ajetes tiernos: 29 kcal, 5 HdC, 1 P
+- 150 gr brotes de ajetes tiernos: 43 kcal, 7 HdC, 2 P
+- 200 gr brotes de ajetes tiernos: 58 kcal, 9 HdC, 3 P
+- 100 gr de melón: 36 kcal, 9 HdC, 0 P
+- 150 gr de melón: 54 kcal, 14 HdC, 0 P
+- 200 gr de melón: 72 kcal, 18 HdC, 1 P
+- 25 gr de queso azul untar: 56 kcal, 1 HdC, 1 P
+- 100 gr de salmón ahumado: 219 kcal, 1 HdC, 24 P
+- 225 gr de salmón ahumado: 493 kcal, 2 HdC, 54 P
