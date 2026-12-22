@@ -472,20 +472,21 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 15
-**22.12.2026 | 178,2 kg | ??? kcal | ??? HdC | ??? P | ??? kcal**
+**22.12.2026 | 178,2 kg | 1036 kcal | 56 HdC | 75 P | 0 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
  - 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
 
 **Almuerzo:**
- - xxx
+ - 25 gr de avellanas tostadas: 173 kcal, 2 HdC, 3 P
 
 **Comida:**
- - xxx
+ - 300 gr brotes de ajetes tiernos: 86 kcal, 14 HdC, 4 P
+ - 200 gr de lacón a la gallega: 306 kcal, 2 HdC, 34 P
 
 **Merienda:**
- - xxx
+ - 200gr de queso cotagge: 188 kcal, 4 HdC, 24 P
 
 **Cena:**
  - xxx

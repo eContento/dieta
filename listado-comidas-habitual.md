@@ -85,3 +85,5 @@
 - 25 gr de queso azul untar: 56 kcal, 1 HdC, 1 P
 - 100 gr de salmón ahumado: 219 kcal, 1 HdC, 24 P
 - 225 gr de salmón ahumado: 493 kcal, 2 HdC, 54 P
+- 100 gr de lacón a la gallega: 153 kcal, 1 HdC, 17 P
+- 200 gr de lacón a la gallega: 306 kcal, 2 HdC, 34 P
