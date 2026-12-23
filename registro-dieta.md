@@ -18,6 +18,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 13](#día-13) | 20.12.2026 | 180,0 kg | 1344 kcal | 84 HdC | 107 P | -564 kcal
 [Día 14](#día-14) | 21.12.2026 | 179,1 kg | 1577 kcal | 86 HdC | 154 P | 0 kcal
 [Día 15](#día-15) | 22.12.2026 | 178,2 kg | 1655 kcal | 60 HdC | 141 P | ? kcal
+[Día 16](#día-16) | 23.12.2026 | 177,7 kg | ??? kcal | ??? HdC | ??? P | 0 kcal
 
 ## Gráfico
 ![Peso](./img/chart.svg)
@@ -498,5 +499,34 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 **Comentarios:**
  - he debido de dormir con la pierna encogida porque al levantarme me dolía la rodilla izquierda. Aunque ayer no hice nada de desgaste articular. Es posible que comience a tener cierto grado de artrosis en esa rodilla. 
  - por la tarde/noche estoy muy cansado. No sé si me faltan HdC, o son las agujetas del gym que empiezan a pasar mella. Si mañana puedo ir, haré algo de cardio.
+
+[⬆️](#tabla-resumen) 
+
+---
+
+### Día 16
+**23.12.2026 | 177,7 kg | ??? kcal | ??? HdC | ??? P | 0 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+ - 150 gr de melón: 54 kcal, 14 HdC, 0 P
+
+**Almuerzo:**
+ - 25 gr de avellanas tostadas: 173 kcal, 2 HdC, 3 P
+
+**Comida:**
+ - xxx
+
+**Merienda:**
+ - xxx
+
+**Cena:**
+ - xxx
+
+**Ejercicio:**  
+ - xxx
+
+**Comentarios:**
+ - xxx
 
 [⬆️](#tabla-resumen) 
