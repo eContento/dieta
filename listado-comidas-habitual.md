@@ -26,13 +26,16 @@
 - 300 gr coliflor, brocolí y zanahoria: 75 kcal, 11 HdC, 4 P
 - 200 gr de salmón a la plancha: 416 kcal, 0 HdC, 38 P
 - 1 barrita tostada con tomate: 275 kcal, 38 HdC, 7 P
+- 1 copa de vino: 135 kcal, 3 HdC, 0 P
 - 37,5 cl de vino: 225 kcal, 7 HdC, 2 P
 - 150 gr de ternera con pimientos (chino): 230 kcal, 8 HdC, 15 P 
 - 300 gr de ternera con pimientos (chino): 460 kcal, 15 HdC, 30 P 
 - 450 gr de ternera con pimientos (chino): 690 kcal, 23 HdC, 45 P 
 - 1 rollito de primavera: 170 kcal, 16 HdC, 3 P 
+- 50 gr de entrecot:   83 kcal, 0 HdC,  9 P
 - 100 gr de entrecot: 165 kcal, 0 HdC, 19 P
 - 200 gr de entrecot: 330 kcal, 0 HdC, 39 P
+- 250 gr de entrecot: 413 kcal, 0 HdC, 39 P
 - 300 gr de entrecot: 495 kcal, 0 HdC, 58 P
 - 100 gr de setas a la plancha: 34 kcal, 7 HdC, 3 P
 - 200 gr de setas a la plancha: 68 kcal, 14 HdC, 6 P
@@ -43,6 +46,7 @@
 - 100 gr de atún en conserva: 171 kcal, 0 HdC, 25 P
 - 150 gr de atún en conserva: 257 kcal, 0 HdC, 37 P
 - 250 gr de crema de hongos: 105 kcal, 8 HdC, 2 P
+- 500 gr de crema de hongos: 210 kcal, 16 HdC, 4 P
 - 1 tostada de pan con cereales y semillas: 42 kcal, 7 HdC, 1 P
 - 2 tostada de pan con cereales y semillas: 84 kcal, 14 HdC, 3 P
 - 100 gr de solomillo de cerdo a la planca: 131 kcal, 0 HdC, 21 P
@@ -87,3 +91,8 @@
 - 225 gr de salmón ahumado: 493 kcal, 2 HdC, 54 P
 - 100 gr de lacón a la gallega: 153 kcal, 1 HdC, 17 P
 - 200 gr de lacón a la gallega: 306 kcal, 2 HdC, 34 P
+- 50 gr de verduras rebozadas:   86 kcal, 12 HdC, 1 P
+- 100 gr de verduras rebozadas: 191 kcal, 24 HdC, 2 P
+- 200 gr de verduras rebozadas: 382 kcal, 48 HdC, 4 P
+- 50 gr de patatas fritas (chips):  272 kcal, 25 HdC, 3 P
+- 100 gr de patatas fritas (chips): 543 kcal, 50 HdC, 6 P 

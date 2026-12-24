@@ -18,7 +18,8 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 [Día 13](#día-13) | 20.12.2026 | 180,0 kg | 1344 kcal | 84 HdC | 107 P | -564 kcal
 [Día 14](#día-14) | 21.12.2026 | 179,1 kg | 1577 kcal | 86 HdC | 154 P | 0 kcal
 [Día 15](#día-15) | 22.12.2026 | 178,2 kg | 1655 kcal | 60 HdC | 141 P | ? kcal
-[Día 16](#día-16) | 23.12.2026 | 177,7 kg | ??? kcal | ??? HdC | ??? P | 0 kcal
+[Día 16](#día-16) | 23.12.2026 | 177,7 kg | 2164 kcal | 143 HdC | 86 P | 0 kcal
+[Día 17](#día-17) | 24.12.2026 | 177,4 kg | ??? kcal | ??? HdC | ??? P | 0 kcal
 
 ## Gráfico
 ![Peso](./img/chart.svg)
@@ -505,7 +506,7 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 16
-**23.12.2026 | 177,7 kg | ??? kcal | ??? HdC | ??? P | 0 kcal**
+**23.12.2026 | 177,7 kg | 2164 kcal | 143 HdC | 86 P | 0 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
@@ -515,15 +516,42 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
  - 25 gr de avellanas tostadas: 173 kcal, 2 HdC, 3 P
 
 **Comida:**
+ - 200 gr de verduras rebozadas: 382 kcal, 48 HdC, 4 P
+ - 250 gr de entrecot: 413 kcal, 0 HdC, 39 P
+ - 1 copa de vino: 135 kcal, 3 HdC, 0 P
+
+**Merienda:**
+ - 1 copa de cerveza: 221 kcal, 19 HdC, 1 P
+ - 50 gr de patatas fritas (chips):  272 kcal, 25 HdC, 3 P
+
+**Cena:**
+ - 500 gr de crema de hongos: 210 kcal, 16 HdC, 4 P
+ - carpaccio con parmesano: 169 kcal, 1 HdC, 23 P
+
+**Comentarios:**
+ - Ya empiezan las fiestas. Me he pasado y he comido fuera con mi hermana. Las verduras en tempura estaban rebozadas, no era tempura. Al menos no me comí las patatas del entrecot ni el pan. Pero luego por la tarde, con mi hermana, me tomé una cerveza con patatas fritas. 
+
+[⬆️](#tabla-resumen) 
+
+---
+
+### Día 17
+**24.12.2026 | 177,4 kg | ??? kcal | ??? HdC | ??? P | 0 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
+ - 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
+
+**Almuerzo:**
+ - xxx
+
+**Comida:**
  - xxx
 
 **Merienda:**
  - xxx
 
 **Cena:**
- - xxx
-
-**Ejercicio:**  
  - xxx
 
 **Comentarios:**
