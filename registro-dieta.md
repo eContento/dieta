@@ -536,25 +536,39 @@ Nº de Dia | Fecha | Peso | Kcal | gr de HdC| gr de Proteinas | Kcal gastadas
 ---
 
 ### Día 17
-**24.12.2026 | 177,4 kg | ??? kcal | ??? HdC | ??? P | 0 kcal**
+**24.12.2026 | 177,4 kg | 3000 kcal | 100 HdC | 100 P | 0 kcal**
 
 **Desayuno:**  
  - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
  - 1 torta de aceite de Inés Rosales: 148 kcal, 19 HdC, 1 P
 
-**Almuerzo:**
- - xxx
+**Comida:**
+ - crema de verduras DIA% (500 g): 205 kcal, 17 HdC, 6 P
+ - 200gr de queso cotagge: 188 kcal, 4 HdC, 24 P
+
+**Cena:**
+ - cena de nochebuena: 2000 Kcal
+
+**Comentarios:**
+ - Hoy es nochebuena, así que calorías incontables: cerveza, vino, aperitivos, rabo de toro, mazapanes…
+
+[⬆️](#tabla-resumen) 
+
+---
+
+### Día 18
+**25.12.2026 | 177,6 kg | ??? kcal | ??? HdC | ??? P | 0 kcal**
+
+**Desayuno:**  
+ - 1 vaso grande de leche con café soluble: 135 kcal, 15 HdC, 9 P
 
 **Comida:**
- - xxx
-
-**Merienda:**
  - xxx
 
 **Cena:**
  - xxx
 
 **Comentarios:**
- - xxx
+ - Hoy es navidad
 
 [⬆️](#tabla-resumen) 
